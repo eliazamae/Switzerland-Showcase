@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Switzerland</title>
+  <meta name="description" content="About Switzerland: geography, regions, and travel basics." />
+  <link rel="icon" href="https://fav.farm/🇨🇭" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body data-bs-theme="dark" class="bg-body-tertiary d-flex flex-column min-vh-100">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark bg-opacity-75 sticky-top border-bottom border-light-subtle" style="backdrop-filter: saturate(180%) blur(10px);">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Switzerland</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="culture.html">Culture</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="tips.html">Travel Tips</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <button id="themeToggle" type="button" class="btn btn-outline-light btn-sm">
+              <i class="bi bi-moon-stars me-1"></i><span class="d-none d-sm-inline">Theme</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container-xxl py-4 flex-grow-1">
+    <div class="pb-3 border-bottom mb-4">
+      <h1 class="h2 mb-1">About Switzerland</h1>
+      <p class="text-muted">A compact country of peaks, lakes, and multilingual culture at Europe’s heart.</p>
+    </div>
+
+    <section class="py-3">
+      <div class="bg-body-secondary rounded-4 p-4 p-lg-5">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <img class="img-fluid rounded"
+              src="assets/images/oeschinensee.jpg"
+              alt="Swiss mountains and lake">
+          </div>
+          <div class="col-lg-6">
+            <h2 class="h4">Geography & Regions</h2>
+            <p>Switzerland spans the Alps, the Central Plateau, and the Jura. Regions like Valais, Bernese Oberland, and
+              Ticino each offer distinct scenery and culture.</p>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="card h-100 shadow-lg">
+                  <div class="card-body">
+                    <h3 class="h6"><i class="bi bi-translate me-2"></i>Languages</h3>
+                    <p class="mb-0">German, French, Italian, Romansh</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card h-100 shadow-lg">
+                  <div class="card-body">
+                    <h3 class="h6"><i class="bi bi-cash-coin me-2"></i>Currency</h3>
+                    <p class="mb-0">Swiss Franc (CHF)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-4">
+      <div class="bg-body-secondary rounded-4 p-4">
+        <h2 class="h4 mb-3">Popular Scenic Routes</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-lg">
+              <div class="card-body">
+                <h3 class="h6">Glacier Express</h3>
+                <p class="mb-0">Panoramic rail between Zermatt and St. Moritz across dramatic valleys.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-lg">
+              <div class="card-body">
+                <h3 class="h6">Bernina Express</h3>
+                <p class="mb-0">UNESCO-listed route into Italy with spirals and high viaducts.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-lg">
+              <div class="card-body">
+                <h3 class="h6">GoldenPass</h3>
+                <p class="mb-0">From Lucerne to Lake Geneva through storybook landscapes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white-50 mt-5">
+    <div class="container py-3">
+      <p class="mb-0">© <span id="year"></span> Eliaza Mae Malibiran BSIT 3-1</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" type="button" class="btn btn-danger rounded-circle position-fixed bottom-0 end-0 m-4 p-0 d-none" style="width:48px;height:48px;">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+    <span class="visually-hidden">Back to top</span>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    (function(){
+      const key='theme', btn=document.getElementById('themeToggle'), body=document.body;
+      const saved=localStorage.getItem(key);
+      if(saved==='light'||saved==='dark') body.setAttribute('data-bs-theme', saved);
+      btn.addEventListener('click', function(){
+        const next=body.getAttribute('data-bs-theme')==='dark'?'light':'dark';
+        body.setAttribute('data-bs-theme', next); localStorage.setItem(key, next);
+        this.innerHTML=(next==='dark'?'<i class="bi bi-moon-stars me-1"></i>':'<i class="bi bi-brightness-high me-1"></i>')+'<span class="d-none d-sm-inline">Theme</span>';
+      });
+    })();
+    (function(){
+      const btn=document.getElementById('backToTop');
+      window.addEventListener('scroll',()=>{ if(window.scrollY>200) btn.classList.remove('d-none'); else btn.classList.add('d-none');});
+      btn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+    })();
+  </script>
+</body>
+
+</html>
